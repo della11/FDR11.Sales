@@ -1,0 +1,6 @@
+@FDR11.Sales.Rest_HostAddress = http://localhost:5121
+
+GET {{FDR11.Sales.Rest_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

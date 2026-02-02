@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Muflone.Eventstore.gRPC" Version="8.1.0" />
+    <PackageReference Include="Muflone.Saga.Persistence.MongoDb" Version="6.0.0" />
+    <PackageReference Include="Muflone.Transport.RabbitMQ" Version="8.2.0" />
+    <PackageReference Include="Muflone.Transport.RabbitMQ.Saga" Version="8.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FDR11.Sales.Acl\FDR11.Sales.Acl.csproj" />
+    <ProjectReference Include="..\FDR11.Sales.Domain\FDR11.Sales.Domain.csproj" />
+    <ProjectReference Include="..\FDR11.Sales.SharedKernel\FDR11.Sales.SharedKernel.csproj" />
+    <ProjectReference Include="..\FDR11.Shared\FDR11.Shared.csproj" />
+  </ItemGroup>
+
+</Project>

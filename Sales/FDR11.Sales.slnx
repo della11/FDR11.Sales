@@ -1,0 +1,25 @@
+<Solution>
+  <Folder Name="/10 Domain/">
+    <Project Path="../FDR11.Sales.Domain/FDR11.Sales.Domain.csproj" Id="2df10881-f586-41ac-8713-03fc00397d7b" />
+  </Folder>
+  <Folder Name="/30 Shared/">
+    <Project Path="../FDR11.Sales.SharedKernel/FDR11.Sales.SharedKernel.csproj" Id="05476fbb-a4c5-4b80-aa18-2fd3541ad68a" />
+    <Project Path="../FDR11.Shared/FDR11.Shared.csproj" Id="96d9f7c9-0029-4eba-beac-d262a6d86a8b" />
+  </Folder>
+  <Folder Name="/40 ReadModel/">
+    <Project Path="../FDR11.Sales.ReadModel/FDR11.Sales.ReadModel.csproj" Id="3f7458e6-e592-4d73-a130-84542cdd0bf1" />
+  </Folder>
+  <Folder Name="/50 Facade/">
+    <Project Path="../FDR11.Sales.Acl/FDR11.Sales.Acl.csproj" Id="1f1f6aca-6dc7-42f7-b0e9-d33147ed445b" />
+    <Project Path="../FDR11.Sales.Facade/FDR11.Sales.Facade.csproj" Id="6d57fba7-f984-437b-8068-8a8461a97246" />
+  </Folder>
+  <Folder Name="/70 Transport/">
+    <Project Path="../../../../../fullstack/Muflone.Transport.Kafka/Muflone.Transport.Kafka/Muflone.Transport.Kafka.csproj" />
+  </Folder>
+  <Folder Name="/80 Infrastructures/">
+    <Project Path="../FDR11.Sales.Infrastructures/FDR11.Sales.Infrastructures.csproj" Id="1e43adc9-846c-4b76-992b-6cf2513229e9" />
+  </Folder>
+  <Folder Name="/90 Presentation/">
+    <Project Path="../FDR11.Sales.Rest/FDR11.Sales.Rest.csproj" Id="a7120d87-8f99-49cc-a0d7-8be11b659b8f" />
+  </Folder>
+</Solution>
